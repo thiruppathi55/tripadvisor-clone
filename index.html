@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripGuide — Trip Advisor Clone</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#"><span class="logo-dot"></span>TripGuide</a>
+  <nav class="nav">
+    <a href="#destinations">Destinations</a><a href="#popular">Popular Places</a>
+    <a href="#hotels">Hotels</a><a href="#reviews">Reviews</a>
+  </nav>
+  <div class="actions"><a class="btn ghost" href="#reviews">Write a Review</a>
+  <a class="btn dark" href="#destinations">Sign In</a></div>
+</header>
+
+<section class="hero">
+  <h1>Where to, traveller?</h1>
+  <p>Search destinations, hotels and things to do — plan your next trip with real traveller reviews.</p>
+  <form class="search" action="#destinations">
+    <input type="text" placeholder="Search a city, hotel or attraction..." aria-label="Search">
+    <input type="date" aria-label="Travel date">
+    <select aria-label="Travellers"><option>1 traveller</option><option selected>2 travellers</option><option>3+ travellers</option></select>
+    <button type="submit">Search</button>
+  </form>
+  <div class="chips"><a href="#destinations">Chennai</a><a href="#destinations">Ooty</a><a href="#destinations">Goa</a><a href="#destinations">Munnar</a><a href="#destinations">Jaipur</a></div>
+</section>
+
+<main>
+<section id="destinations" class="section">
+  <h2>Trending destinations</h2><p class="sub">Places travellers are searching for right now.</p>
+  <div class="grid cards">
+    <article class="card"><div class="art a1"><span>Chennai</span></div><div class="body"><h3>Chennai, Tamil Nadu</h3><p class="stars">★★★★★ <span>4.6 · 12,480 reviews</span></p><p>Marina Beach, Kapaleeshwarar Temple and filter coffee mornings.</p><p class="price">Hotels from <strong>₹1,899</strong>/night</p></div></article>
+    <article class="card"><div class="art a2"><span>Ooty</span></div><div class="body"><h3>Ooty, Nilgiris</h3><p class="stars">★★★★★ <span>4.7 · 9,210 reviews</span></p><p>Tea gardens, toy train rides and cool mountain air.</p><p class="price">Hotels from <strong>₹2,499</strong>/night</p></div></article>
+    <article class="card"><div class="art a3"><span>Goa</span></div><div class="body"><h3>Goa</h3><p class="stars">★★★★☆ <span>4.5 · 18,930 reviews</span></p><p>Beaches, shacks, churches and sunset cruises.</p><p class="price">Hotels from <strong>₹2,199</strong>/night</p></div></article>
+    <article class="card"><div class="art a4"><span>Munnar</span></div><div class="body"><h3>Munnar, Kerala</h3><p class="stars">★★★★★ <span>4.8 · 7,640 reviews</span></p><p>Misty hills, waterfalls and endless green tea estates.</p><p class="price">Hotels from <strong>₹2,799</strong>/night</p></div></article>
+    <article class="card"><div class="art a5"><span>Jaipur</span></div><div class="body"><h3>Jaipur, Rajasthan</h3><p class="stars">★★★★☆ <span>4.6 · 11,050 reviews</span></p><p>Hawa Mahal, Amber Fort and colourful bazaars.</p><p class="price">Hotels from <strong>₹1,699</strong>/night</p></div></article>
+    <article class="card"><div class="art a6"><span>Kodaikanal</span></div><div class="body"><h3>Kodaikanal</h3><p class="stars">★★★★★ <span>4.7 · 6,320 reviews</span></p><p>Lake boating, pine forests and chocolate shops.</p><p class="price">Hotels from <strong>₹2,099</strong>/night</p></div></article>
+  </div>
+</section>
+
+<section id="popular" class="section alt">
+  <h2>Popular places to visit</h2><p class="sub">Top-rated attractions picked by travellers.</p>
+  <div class="grid places">
+    <article class="place"><span class="rank">1</span><div><h3>Marina Beach</h3><p>Chennai · Beach</p><p class="stars">★★★★★ <span>4.6</span></p></div></article>
+    <article class="place"><span class="rank">2</span><div><h3>Nilgiri Mountain Railway</h3><p>Ooty · Scenic train</p><p class="stars">★★★★★ <span>4.8</span></p></div></article>
+    <article class="place"><span class="rank">3</span><div><h3>Baga Beach</h3><p>Goa · Beach</p><p class="stars">★★★★☆ <span>4.4</span></p></div></article>
+    <article class="place"><span class="rank">4</span><div><h3>Amber Fort</h3><p>Jaipur · Fort</p><p class="stars">★★★★★ <span>4.7</span></p></div></article>
+    <article class="place"><span class="rank">5</span><div><h3>Eravikulam National Park</h3><p>Munnar · Nature</p><p class="stars">★★★★☆ <span>4.5</span></p></div></article>
+    <article class="place"><span class="rank">6</span><div><h3>Kodaikanal Lake</h3><p>Kodaikanal · Lake</p><p class="stars">★★★★★ <span>4.6</span></p></div></article>
+  </div>
+</section>
+
+<section id="hotels" class="section">
+  <h2>Stay somewhere great</h2>
+  <div class="banner"><div><h3>Travellers' Choice stays</h3><p>Hand-picked hotels with 4.5+ ratings, free cancellation and breakfast included.</p></div><a class="btn light" href="#destinations">Browse stays</a></div>
+</section>
+
+<section id="reviews" class="section alt">
+  <h2>Recent traveller reviews</h2>
+  <div class="grid cards">
+    <blockquote class="review"><p class="stars">★★★★★</p><p>"Ooty toy train ride was the highlight of our family trip. Book tickets early!"</p><footer>— Priya, Coimbatore</footer></blockquote>
+    <blockquote class="review"><p class="stars">★★★★☆</p><p>"Marina Beach at sunrise is beautiful. Go before 7 AM to avoid the crowd."</p><footer>— Karthik, Madurai</footer></blockquote>
+    <blockquote class="review"><p class="stars">★★★★★</p><p>"Munnar tea gardens look exactly like the photos. Carry a light jacket."</p><footer>— Divya, Kochi</footer></blockquote>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div><strong>TripGuide</strong><p>A Trip Advisor clone built with HTML &amp; CSS for learning.</p></div>
+  <div><h4>Explore</h4><a href="#destinations">Destinations</a><a href="#popular">Popular Places</a><a href="#hotels">Hotels</a></div>
+  <div><h4>Company</h4><a href="#reviews">Reviews</a><a href="#">About</a><a href="#">Help</a></div>
+  <div><h4>Author</h4><p>Thiruppathi Selvam<br>Full Stack Bootcamp B25</p></div>
+</footer>
+</body></html>
